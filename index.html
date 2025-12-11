@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لعبة الشطرنج الجميلة</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="welcomeScreen" class="welcome-screen">
+        <div class="welcome-content">
+            <h1>مرحباً بك في لعبة الشطرنج الجميلة!</h1>
+            <p>استمتع بلعبة شطرنج مثيرة ضد ذكاء اصطناعي قوي.</p>
+            <p>انقر على القطعة لاختيارها، ثم على المربع المستهدف للحركة.</p>
+            <button id="startBtn">ابدأ اللعب</button>
+        </div>
+    </div>
+    
+    <div id="gameContainer" class="container hidden">
+        <h1>لعبة الشطرنج ضد الذكاء الاصطناعي</h1>
+        <div class="game-area">
+            <canvas id="chessBoard" width="600" height="600"></canvas>
+            <div class="info-panel">
+                <div id="turn">دورك</div>
+                <div id="status"></div>
+                <button id="restartBtn">إعادة اللعب</button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/chess.js/0.12.0/chess.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
